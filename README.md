@@ -25,6 +25,9 @@ Describe the pipeline stages here, for example:
 - tb/ : testbench files
 - docs/ : diagrams and waveforms
 
+<img width="1061" height="392" alt="16bit sche" src="https://github.com/user-attachments/assets/2b1bf995-4669-492c-af27-4eed0765ba37" />
+
+
 ## How to Simulate
 1. Open Vivado and create a new project
 2. Add files from rtl/ as design sources
